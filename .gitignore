@@ -1,0 +1,24 @@
+# compiled output
+/dist
+/node_modules
+/build
+
+# Ignore Logs
+*.log
+
+# Ignore Environment Variables
+.env
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Ignore Prisma generated files
+/generated/prisma
+
+
