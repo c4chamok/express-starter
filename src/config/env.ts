@@ -1,5 +1,6 @@
 import dotenv from "dotenv";
 import { z } from "zod";
+import ip from "ip";
 
 dotenv.config();
 
@@ -9,4 +10,4 @@ const envSchema = z.object({
   NODE_ENV: z.enum(["development", "production"])
 });
 
-export const env = envSchema.parse(process.env);
+export const env = { ...envSchema.parse(process.env), ip: ip.address() };

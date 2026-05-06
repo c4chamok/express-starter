@@ -1,8 +1,8 @@
-import ip from "ip";
 import app from "./app";
 import { env } from "./config/env";
+import logger from "./utils/logger";
 
 app.listen(env.PORT, () => {
     
-  console.log(`Server running at http://${ip.address()}:${env.PORT}`);
+  logger.info(`Server running at http://${env.ip}:${env.PORT}`);
 });
